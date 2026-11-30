@@ -37,20 +37,20 @@ Work Experience
   - Grading assignments, tests, and exams with the teaching team.
 
 * **Student Assistant – IT (HiWi)**  
-  [Chair of Developmental Psychology – Universität des Saarlandes](https://www.uni-saarland.de/en/lehrstuhl/aschersleben.html), Saarbrücken, Germany — *Apr 2025 – Present*  
+  [Chair of Developmental Psychology – Universität des Saarlandes](https://www.uni-saarland.de/en/lehrstuhl/aschersleben.html), Saarbrücken, Germany — *Apr 2025 – September 2026*  
   - Providing technical support for faculty and staff across Windows and macOS platforms.
   - Performing system maintenance, backups, and network troubleshooting. 
   - Maintaining the department website and coordinating with central IT services.
 
 * **Research Assistant**  
-  [ZeMA – Center for Mechatronics and Automation Technology](https://zema.de/), Saarbrücken, Germany — *Apr 2025 – Present*  
+  [ZeMA – Center for Mechatronics and Automation Technology](https://zema.de/), Saarbrücken, Germany — *Apr 2025 – June 2025*  
   - Conducting research on AI-driven human digital twin systems for personalized knee rehabilitation.  
   - Building ML/DL models to predict biomechanical indicators and rehabilitation outcomes.
   - Investigating privacy risks and security vulnerabilities in AI-driven human digital twin systems for medical data.
   - Affiliated with [IMSL – Intelligent Monitoring and Systems Lab](https://imsl.de/)
 
 * **Teaching Assistant – StatsLab**  
-  [Universität des Saarlandes](https://www.uni-saarland.de/), Saarbrücken, Germany — *Apr 2025 – Present*  
+  [Universität des Saarlandes](https://www.uni-saarland.de/), Saarbrücken, Germany — *Apr 2025 – August 2026*  
   - Conducting weekly tutorials on statistics and helping students in assignments.
   - Grading assignments, tests, and exams with the teaching team. 
 
