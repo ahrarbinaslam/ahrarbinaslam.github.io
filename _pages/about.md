@@ -12,7 +12,7 @@ I am a Master's student in Cybersecurity at [Universität des Saarlandes](https:
 
 My academic journey began at [Mehran University of Engineering and Technology](https://www.muet.edu.pk/), where I graduated as the **1st position holder** in my batch with a Bachelor's in Telecommunication Engineering. My undergraduate thesis focused on leveraging Natural Language Processing (NLP) for public health screening during the COVID-19 pandemic, under the supervision of [Dr. Zafi Sherhan Syed](https://scholar.google.com/citations?user=OLku1akAAAAJ&hl=en).
 
-Currently, I am working as a **Cybersecurity Engineer** at [Secuvera GmbH](https://www.secuvera.de/) and as a **Teaching Assistant** for the Human Computer Interaction course led by Prof. Dr. Jürgen Steimle at Universität des Saarlandes.
+Currently, I am working as a **Cybersecurity Engineer** at [Secuvera GmbH](https://www.secuvera.de/) and completing my Master Thesis in the area of Usable Security.
 
 ---
 
@@ -27,6 +27,8 @@ I am always open to collaboration and research opportunities in any of the above
 
 ### What's New?
 
+- _November 2026_: I successfully completed my Deutsch B2 course at [Elefant Sprachschule Saarbrücken](https://elefantschule.de/) with 89/100 marks in the final exam.
+- _November 2026_: I passed my telc B1 Deutsch Prüfung with 284/300 marks. 
 - _March 2026_: I will be starting my master thesis at [CISPA Helmholtz Center for Information Security](https://cispa.de/en).
 - _November 2025_: I will be working as a **Teaching Assistant** at Universität des Saarlandes for the course Human Computer Interaction.
 - _July 2025_: I have started a new role as a **Cybersecurity Engineer** at [Secuvera GmbH](https://www.secuvera.de/).
