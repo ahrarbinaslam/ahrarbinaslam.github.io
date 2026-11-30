@@ -28,7 +28,7 @@ I am always open to collaboration and research opportunities in any of the above
 ### What's New?
 
 - _November 2026_: I successfully completed my Deutsch B2 course at [Elefant Sprachschule Saarbrücken](https://elefantschule.de/) with 89/100 marks in the final exam.
-- _November 2026_: I passed my telc B1 Deutsch Prüfung with 284/300 marks. 
+- _November 2026_: I passed my [telc B1 Deutsch Prüfung](https://results.telc.net/vb?credential=telc-DrukaElUIfcC) with 284/300 marks. 
 - _March 2026_: I will be starting my master thesis at [CISPA Helmholtz Center for Information Security](https://cispa.de/en).
 - _November 2025_: I will be working as a **Teaching Assistant** at Universität des Saarlandes for the course Human Computer Interaction.
 - _July 2025_: I have started a new role as a **Cybersecurity Engineer** at [Secuvera GmbH](https://www.secuvera.de/).
