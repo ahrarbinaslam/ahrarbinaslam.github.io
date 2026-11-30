@@ -20,15 +20,19 @@ Education
 Work Experience
 ======
 
+* **Security Evaluator**  
+  [Secuvera GmbH](https://www.secuvera.de/), Gäufelden/Stuttgart, Germany — *January 2027 – Present*
+  - To be announced
+
 * **Cyber Security Engineer**  
-  [Secuvera GmbH](https://www.secuvera.de/), Gäufelden/Stuttgart, Germany — *July 2025 – Present*  
+  [Secuvera GmbH](https://www.secuvera.de/), Gäufelden/Stuttgart, Germany — *July 2025 – December 2026*  
   - Working in a DevSecOps role, embedding security across the development and deployment lifecycle of containerized applications.
   - Conducting research on Docker & Kubernetes security to strengthen container hardening, configuration, and runtime protection.
   - Implementing security best practices for AWS cloud services.
   - Automating virtual machines and integrating security tools into CI/CD pipelines for continuous monitoring.
 
 * **Teaching Assistant – Human Computer Interaction**  
-  [Universität des Saarlandes](https://www.uni-saarland.de/), Saarbrücken, Germany — *Nov 2025 – Present*  
+  [Universität des Saarlandes](https://www.uni-saarland.de/), Saarbrücken, Germany — *Nov 2025 – April 2026*  
   - Conducting weekly tutorials on statistics and helping students in assignments.
   - Grading assignments, tests, and exams with the teaching team.
 
@@ -76,7 +80,7 @@ Skills
 * **Programming:** Python, MATLAB, C++, JavaScript, SQL  
 * **Libraries/Frameworks:** Scikit-learn, Pandas, Numpy, Matplotlib, NLTK, SpaCy  
 * **Tools:** Wireshark, Cisco Packet Tracer, eNSP, PowerBI, Git, LaTeX  
-* **Languages:** English (C1), German (A2)
+* **Languages:** English (C1), German (B2)
 
 Publications
 ======
