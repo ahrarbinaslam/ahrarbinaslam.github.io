@@ -77,9 +77,11 @@ Work Experience
 
 Skills
 ======
-* **Programming:** Python, MATLAB, C++, JavaScript, SQL  
-* **Libraries/Frameworks:** Scikit-learn, Pandas, Numpy, Matplotlib, NLTK, SpaCy  
-* **Tools:** Wireshark, Cisco Packet Tracer, eNSP, PowerBI, Git, LaTeX  
+* **Programming:** Python, MATLAB, C++, JavaScript, Bash, Typescript 
+* **Libraries/Frameworks:** pytorch, Scikit-learn, Pandas, Numpy, Matplotlib, NLTK, SpaCy, LangChain, Transformers,
+* **Cloud and Container Security:** Kubernetes, Docker, Helm, kube-bench, Kubescape, Trivy, Falco, Kyverno, Calico, Azure CLI, Azure RBAC and Managed Identities
+* **Tools and Technologies:** Git, Linux, Nmap, Wireshark, Burp Suite, Metasploit, Garak, SonarQube, PyRIT, Promptfoo, Claude Code, Cursor
+* **Frameworks and Standards:** CIS Benchmarks, OWASP LLM Top 10, OWASP Top 10, Common Criteria (ISO/IEC 15408), MITRE ATTACK, EU AI Act
 * **Languages:** English (C1), German (B2)
 
 Publications
